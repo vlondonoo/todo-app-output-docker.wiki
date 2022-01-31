@@ -1,0 +1,1 @@
+This is the Linux image configuration for docker
