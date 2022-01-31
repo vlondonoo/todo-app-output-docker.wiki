@@ -1,0 +1,1 @@
+This is the configuration for todo app project with mysql database
