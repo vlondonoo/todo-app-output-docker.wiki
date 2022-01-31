@@ -1,0 +1,1 @@
+This is the todo app project with postgres configuration
