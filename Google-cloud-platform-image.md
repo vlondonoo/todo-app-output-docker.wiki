@@ -1,0 +1,1 @@
+This is the configuration to run the project in Google cloud platform
