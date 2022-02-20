@@ -1,4 +1,6 @@
-This is the configuration for todo app project with mysql database
+This is MySQL database custom configuration for todo app derivated project
+
+
 
 ![image](https://user-images.githubusercontent.com/31322102/152727127-873c0d74-a331-4f94-9524-1e246466e318.png)
 
