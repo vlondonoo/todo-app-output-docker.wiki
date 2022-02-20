@@ -9,3 +9,14 @@ To run this was needed to add some extra configuration related to the personal G
 as the following image, the JSON file configurated are the credentials generated from GCP
 
 ![image](https://user-images.githubusercontent.com/31322102/154852008-32a00579-e8f3-4ff0-90ca-c5deee995a74.png)
+
+
+
+The image saved in the cloud storage looks like the one was loaded for the task
+
+![image](https://user-images.githubusercontent.com/31322102/154852605-289e3156-9113-42b6-bd36-5b3e4552bea2.png)
+
+
+![image](https://user-images.githubusercontent.com/31322102/154852636-8ee38f2e-0870-4e82-9cf7-f55678887a35.png)
+
+
