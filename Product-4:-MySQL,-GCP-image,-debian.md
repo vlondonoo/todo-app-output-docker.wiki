@@ -14,9 +14,8 @@ as the following image, the JSON file configurated are the credentials generated
 
 The image saved in the cloud storage looks like the one was loaded for the task
 
-![image](https://user-images.githubusercontent.com/31322102/154852605-289e3156-9113-42b6-bd36-5b3e4552bea2.png)
+![image](https://user-images.githubusercontent.com/31322102/154852714-8dac2483-65f0-45b4-a299-b7cbca4a5522.png)
 
 
-![image](https://user-images.githubusercontent.com/31322102/154852636-8ee38f2e-0870-4e82-9cf7-f55678887a35.png)
-
+![image](https://user-images.githubusercontent.com/31322102/154852858-961a3293-94a8-4e6e-ace0-7bd86e2218a2.png)
 
