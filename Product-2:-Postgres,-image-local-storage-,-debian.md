@@ -1,3 +1,14 @@
-This is the todo app project with postgres configuration
+This is a derivate product of [todo app](https://github.com/vlondonoo/todo-app) project and it is based on [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) with MySQL configuration.
 
-![image](https://user-images.githubusercontent.com/31322102/152726467-18ae37cf-aa0a-487d-91a8-af6167e0569c.png)
+To configure the Postgres database instead of MySQL it was needed to do some changes in the env environment because it is being used sequalize ORM. For the DIALECT variable was needed to change for Postgres also the credentials, for the docker-compose was changed the DB image and the volume path this configuration is the [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch
+
+The following images are the new configurations:
+**.env file**
+
+![image](https://user-images.githubusercontent.com/31322102/154850359-89234d76-6472-4d33-9f58-dc73e5e90343.png)
+
+
+
+**docker-compose file**
+
+![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
