@@ -5,7 +5,8 @@ To configure the Postgres database instead of MySQL it was needed to do some cha
 The following images are the new configurations:
 **.env file**
 
-![image](https://user-images.githubusercontent.com/31322102/154850359-89234d76-6472-4d33-9f58-dc73e5e90343.png)
+![image](https://user-images.githubusercontent.com/31322102/154850725-5be92999-2149-40fa-aac9-0ba467827514.png)
+
 
 
 
