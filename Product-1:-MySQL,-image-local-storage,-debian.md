@@ -1,6 +1,6 @@
 This is MySQL database custom configuration for todo app derivated project
 
-This is configuration to dockerize the project using a **local environment**, a **Debian OS**, and **MySQL database**, the version of this variability is in the  **main** branch of this project
+This configuration is to dockerize the project using a **local environment**, a **Debian OS**, and **MySQL database**, the version of this variability is in the  **main** branch of this project
 
 Since this is a node js app, it is configured the node image in the Dockerfile, for this case it is the node:stretch image, also the image can be selected or downloaded in the [Docker hub](https://hub.docker.com/_/node)
 
