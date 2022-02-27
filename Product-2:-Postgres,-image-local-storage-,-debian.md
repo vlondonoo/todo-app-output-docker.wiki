@@ -5,12 +5,12 @@ este es un segunto producto que esta basado en el producto 1 --- lo que cambia e
 
   The next changes are needed:
 
- ###  1. docker-compose:
+   1.** docker-compose**:
    ![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
 
    For this case instead, use a MySQL image is set a Postgres image with 14.1alpine version also is set a different path for the volume, this time pointing to a PostgreSQL.
 
-  ### 1. .env 
+   1. **.env** 
   ![image](https://user-images.githubusercontent.com/31322102/154850725-5be92999-2149-40fa-aac9-0ba467827514.png)
 
    It is important to change the dialect where is set the type of database that is used, this configuration is needed in that way because it is using sequelize ORM.
