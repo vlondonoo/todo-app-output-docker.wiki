@@ -5,11 +5,11 @@ This time the storage is in cloud using google cloud platform instead of being i
 
 [Google Cloud Platform](https://www.ucloudstore.com/google-cloud-platform/) is Google's massive cloud infrastructure, which operates the traffic and work of all Google users. Its services are mainly based on the creation and implementation of applications and websites with Google.
 
-1. What is a bucket?
+### 1. What is a bucket?
   
    [Buckets](https://cloud.google.com/storage/docs/key-terms#:~:text=Buckets%20are%20the%20basic%20containers,folders%2C%20you%20cannot%20nest%20buckets.) are the basic containers that hold your data. Everything that you store in Cloud Storage must be contained in a bucket.
 
-2.  Credentials
+### 2.  Credentials
 
   To run the project in the local environment is needed to get credentials that identify the project and the user that is trying to get access to the storge either to save or delete the images uploaded from the todo app, this credential generate a JSON file, the credentials can be created using this [web page](https://cloud.google.com/appengine/docs/flexible/nodejs/using-cloud-storage).
 
@@ -17,16 +17,17 @@ This time the storage is in cloud using google cloud platform instead of being i
 
  Instead of using the local environment to save and delete different images, to set in the up and run application deployed with cloud storage is needed to change some files in the code doing specific modifications based on [GCP configuration](https://cloud.google.com/storage/docs/reference/libraries#client-libraries-usage-nodejs). The changes from the different files are in the following images:
  
-  1. **package.json**
-     This file is found in the project root of the gcp-images branch in this todo-app-output-docker repository.
+  ### 1. **package.json**
+   The file is found in the project root of the gcp-images branch in this todo-app-output-docker repository.
 
 
-     ![image](https://user-images.githubusercontent.com/31322102/155898028-22d3b624-87ec-4108-b95a-d9f569ebea5a.png)
+   ![image](https://user-images.githubusercontent.com/31322102/155898028-22d3b624-87ec-4108-b95a-d9f569ebea5a.png)
 
-     This is to install gcp package to work into the project.
+   This is to install gcp package to work into the project.
 
-  1. **list.ejs**
-    This file is found in the project todo-app-output-docker/views/todo/list.ejs path of the gcp-images branch in this todo-app-output-docker repository.
+ ###  2. **list.ejs**
+
+  The file is found in the project todo-app-output-docker/views/todo/list.ejs path of the gcp-images branch in this todo-app-output-docker repository.
   
 
   ![image](https://user-images.githubusercontent.com/31322102/155899872-24f2a807-ea6d-4e80-9b33-53ceb9303d38.png)
@@ -38,9 +39,9 @@ This time the storage is in cloud using google cloud platform instead of being i
 
 
 
-  3. **todoController.js**
+###   3. **todoController.js**
 
-   This file is found in the project todo-app-output-docker/controllers/todoController.js path of the gcp-images branch in this todo-app-output-docker repository.
+   The file is found in the project todo-app-output-docker/controllers/todoController.js path of the gcp-images branch in this todo-app-output-docker repository.
 
   ![image](https://user-images.githubusercontent.com/31322102/155900038-4bd9ffdd-d6bd-4238-a503-4b6024cd01dc.png)
 
