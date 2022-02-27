@@ -6,6 +6,7 @@ This is a second product that is based on MySQL [Product 1](https://github.com/v
   The next changes are needed:
 
   1. **docker-compose**
+ This file is found in the project root of the main branch in this todo-app-output-docker repository, here is the file content:
 
    ![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
 
@@ -14,6 +15,7 @@ This is a second product that is based on MySQL [Product 1](https://github.com/v
 
 
    1. **.env** 
+ this file is found in the project root of the main branch in this todo-app-output-docker repository, here is the file content:
 
   ![image](https://user-images.githubusercontent.com/31322102/154850725-5be92999-2149-40fa-aac9-0ba467827514.png)
 
