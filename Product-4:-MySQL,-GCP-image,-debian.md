@@ -2,6 +2,7 @@ This is the fourth product configured, this is based on local Storage [Product 1
 This time the storage is in cloud using google cloud platform instead of being in the local with a bucket, this configuration can be found in [gcp-images](https://github.com/vlondonoo/todo-app-output-docker/tree/gcp-images) branch
 
 ## What is google cloud platform(GCP)?:
+
 [Google Cloud Platform](https://www.ucloudstore.com/google-cloud-platform/) is Google's massive cloud infrastructure, which operates the traffic and work of all Google users. Its services are mainly based on the creation and implementation of applications and websites with Google.
 
 1. What is a bucket?
@@ -65,40 +66,14 @@ This time the storage is in cloud using google cloud platform instead of being i
 ![image](https://user-images.githubusercontent.com/31322102/155895114-1092bf01-76c6-4fc0-aecf-fdcc3543dde0.png)
 
 
+Using the up and running application and saving images for the task created the image created in the task looks like the following image
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-This variability is based on the [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian), here instead of using the local storage to save the images for the images feature, to store in Cloud with Google Cloud Platform (GCP), this configuration is in [gcp-images](https://github.com/vlondonoo/todo-app-output-docker/tree/gcp-images) branch.
-
-For this was created a new bucket in GCP that will save all the images set in the running todo-app 
-
-![image](https://user-images.githubusercontent.com/31322102/154851706-a9bed87d-5b74-4343-a921-9313b79e3e4f.png)
-
-To run this was needed to add some extra configuration related to the personal GCP credentials, to do this is the [GCP documentation](https://cloud.google.com/appengine/docs/flexible/nodejs/using-cloud-storage)
-
-as the following image, the JSON file configurated are the credentials generated from GCP
-
-![image](https://user-images.githubusercontent.com/31322102/154852008-32a00579-e8f3-4ff0-90ca-c5deee995a74.png)
-
+![image](https://user-images.githubusercontent.com/31322102/154852714-8dac2483-65f0-45b4-a299-b7cbca4a5522.png)
 
 
 The image saved in the cloud storage looks like the one was loaded for the task
 
-![image](https://user-images.githubusercontent.com/31322102/154852714-8dac2483-65f0-45b4-a299-b7cbca4a5522.png)
+
 
 
 ![image](https://user-images.githubusercontent.com/31322102/154852858-961a3293-94a8-4e6e-ace0-7bd86e2218a2.png)
