@@ -5,11 +5,11 @@ este es un segunto producto que esta basado en el producto 1 --- lo que cambia e
 
   The next changes are needed:
 
-   1. **docker-compose**
+  1. **docker-compose**
+
    ![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
 
    For this case instead, use a MySQL image is set a Postgres image with 14.1alpine version also is set a different path for the volume, this time pointing to a PostgreSQL.
-
 
 
 
