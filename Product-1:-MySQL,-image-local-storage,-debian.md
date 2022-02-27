@@ -1,36 +1,56 @@
-## Intro
+This first product has been generated from the derivation of [todo-app](https://github.com/vlondonoo/todo-app) using [spl-engine](https://github.com/AlexCortinas/spl-js-engine/wiki/Documentaci%C3%B3n) or [VariaMos tool](https://github.com/VariaMosORG/VariaMos/wiki), which is the base for the next products. the output result is in [output-todo-base](https://github.com/vlondonoo/todo-app-output-docker/tree/output-todo-base) branch.
 
-This first product has been generated from the derivation del 'branch link', which is the base for the next products, in this case, it is being configured MySQL database, local storage, and a Debian  OS; additionally, the next items are being added to dockerize it and thus generate the specific application 'todo' dockerized.
+For this product, as database variability is being configured MySQL, additionally has a local storage, and a Debian  OS.
 
+## Settings to add deployment components.
 
-## Base application --- de donde viene
-Usisng spl eng or variamos plattaform has beign generated 
- 
-## Settings to add deployment components
- agregar imagenes  y descripciones especificas de los archivos para generar este producto bien descrita
+In order to dockerize this first product in comparison with the output-based application, it is added some files configuration in order to deploy it.
 
-primero mostrar codigo y luego explicarlo
+### 1.  **[Dockerfile](https://dockerlabs.collabnix.com/beginners/dockerfile/Writing-dockerfile.html)**:
+which is a simple text file that contains the commands a user could call to assemble an image.
+this file is found in the project root of the main branch in this todo-app-output-docker repository, here is the file content:
 
-## Execution---- dividir por punto a punto
-doenload
-install docker
-parese en la raiz del proyecto y ejecute el docker-compose
+  ![image](https://user-images.githubusercontent.com/31322102/154849395-abb09440-4ba7-4eed-8022-ba51d9c07722.png)
 
+   Since this is a node js app, it is configured the node image in the Dockerfile, for this case it is the node:stretch image which is a Debian OS, the 
+   image can be selected or downloaded in the [Docker hub](https://hub.docker.com/_/node).
 
-This configuration is to dockerize the project using a **local environment**, a **Debian OS**, and **MySQL database**, the version of this variability is in the  **main** branch of this project
+   WORKDIR is going to be the path of the project where docker is being executed.
 
-Since this is a node js app, it is configured the node image in the Dockerfile, for this case it is the node:stretch image, also the image can be selected or downloaded in the [Docker hub](https://hub.docker.com/_/node)
+   RUN instruction is to install the packages needed to run the project.
 
-![image](https://user-images.githubusercontent.com/31322102/154849395-abb09440-4ba7-4eed-8022-ba51d9c07722.png)
+   COPY instruction is to copy all the files that are found in the project.
 
+   EXPOSE is the port that is going to be used to run the application.
 
-Apart from that in the docker-compose up is configurated an image mysql:5.7 and all needed to connect with a MySQL database,
-the configuration used for this case can be seen in the following image
+   CMD is the command needed to run the project.
+
+### 2. **Docker-compose.yml**:
+It is a tool for defining and running multi-container Docker applications
+this file is found in the project root of the main branch in this todo-app-output-docker repository, here is the file content:
 
 ![image](https://user-images.githubusercontent.com/31322102/154849456-e64d644e-d9b3-4e4b-9b6d-2555c3c5dedd.png)
 
+for the database is configurated an image mysql:5.7 that can be found in [docker hub](https://hub.docker.com/search?q=mysql&type=image)
+the environment commands are the MySQL credentials, also are configured there the exposed ports.
 
-Finally, the environment variables are defined to be customized related to the database
+### 3.  **.env**:
+It is a file that has the configuration needed that is set for the project as MySQL information. This file is found in the project root of the main branch in this todo-app-output-docker repository, here is the file content:
 
-![image](https://user-images.githubusercontent.com/31322102/154849550-2076c65f-2a2b-450f-ad20-4e7c1e618974.png)
+  ![image](https://user-images.githubusercontent.com/31322102/155894679-d0fbee4e-6fd5-408d-be9d-96556fdb12ed.png)
+
+ as for the project is using the ORM [sequelize ](https://sequelize.org/) is important to specify the dialect which means the database that for this case is MySQL and the host which depends on where is running the project, here as a dockerized project should be the name of configuration name for the database in the docker-compose.yml.
+
+## Execution
+
+1. Install [docker](https://docs.docker.com/desktop/) in the local environment 
+1. Download this project from the [main branch](https://github.com/vlondonoo/todo-app-output-docker)
+1. Configure the .env file which is at the root of the project, setting the user and password credentials as user and password.
+1. In the terminal go to project the root path and run the command `docker-compose up`.
+1. Go to _localhost:3000_ or the URL or the port that is exposed in the Dockerfile and todo project is up to be used and it should looks like the image bellow:
+
+![image](https://user-images.githubusercontent.com/31322102/155895114-1092bf01-76c6-4fc0-aecf-fdcc3543dde0.png)
+
+
+
 
