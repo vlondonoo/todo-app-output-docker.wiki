@@ -1,3 +1,36 @@
+Intro
+
+## que es gcp y 2.1 Creacion bucket GCp--- pegar imagenes
+
+2.2 obtnr credenciles
+
+##  Cambios vs proucto 1
+
+3.1 creacion archivo de credenciales y pegarlo en la raiz
+
+ meciona por items el archivo cambiado y mostrar la imagen
+
+## Execution
+
+Mostrar resultado final
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 This variability is based on the [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian), here instead of using the local storage to save the images for the images feature, to store in Cloud with Google Cloud Platform (GCP), this configuration is in [gcp-images](https://github.com/vlondonoo/todo-app-output-docker/tree/gcp-images) branch.
 
 For this was created a new bucket in GCP that will save all the images set in the running todo-app 
