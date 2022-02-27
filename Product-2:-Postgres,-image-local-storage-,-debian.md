@@ -28,7 +28,7 @@ This is a second product configured that is based on MySQL [Product 1](https://g
 
 1. Install [docker](https://docs.docker.com/desktop/) in the local environment. 
 1. Download this project from the [main branch](https://github.com/vlondonoo/todo-app-output-docker).
-1. Configure the .env file which is at the root of the project, setting the user and password MySQLcredentials as user and password.
+1. Configure the .env file which is at the root of the project, setting the user and password Postgres credentials as user and password.
 1. In the terminal go to project the root path and run the command `docker-compose up`.
 1. Go to _localhost:3000_ or the URL or the port that is exposed in the Dockerfile and todo project is up to be used and it should look like the image below:
 
