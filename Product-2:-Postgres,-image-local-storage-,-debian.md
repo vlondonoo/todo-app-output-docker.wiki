@@ -1,4 +1,4 @@
-este es un segunto producto que esta basado en el producto 1 --- lo que cambia es postgresThis is a derivate product of [todo app](https://github.com/vlondonoo/todo-app) project and it is based on [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) with MySQL configuration.
+This is a second product that is based on MySQL [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) which is derivated from  [todo app](https://github.com/vlondonoo/todo-app) project.
 
 ## Changes with respect to product 1
   To dockerize this new project using database variability which this time is Postgres, with local storage and Debian OS. these changes are in [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
