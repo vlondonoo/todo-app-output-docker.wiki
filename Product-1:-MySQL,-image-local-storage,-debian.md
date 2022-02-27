@@ -1,4 +1,21 @@
-This is MySQL database custom configuration for todo app derivated project
+## Intro
+
+This first product has been generated from the derivation del 'branch link', which is the base for the next products, in this case, it is being configured MySQL database, local storage, and a Debian  OS; additionally, the next items are being added to dockerize it and thus generate the specific application 'todo' dockerized.
+
+
+## Base application --- de donde viene
+Usisng spl eng or variamos plattaform has beign generated 
+ 
+## Settings to add deployment components
+ agregar imagenes  y descripciones especificas de los archivos para generar este producto bien descrita
+
+primero mostrar codigo y luego explicarlo
+
+## Execution---- dividir por punto a punto
+doenload
+install docker
+parese en la raiz del proyecto y ejecute el docker-compose
+
 
 This configuration is to dockerize the project using a **local environment**, a **Debian OS**, and **MySQL database**, the version of this variability is in the  **main** branch of this project
 
