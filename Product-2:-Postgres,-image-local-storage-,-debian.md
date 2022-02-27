@@ -1,32 +1,31 @@
-Intro
+este es un segunto producto que esta basado en el producto 1 --- lo que cambia es postgresThis is a derivate product of [todo app](https://github.com/vlondonoo/todo-app) project and it is based on [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) with MySQL configuration.
 
-este es un segunto producto que esta basado en el producto 1 --- lo que cambia es postgres
+## Changes with respect to product 1
+  To dockerize this new project using database variability which this time is Postgres, with local storage and Debian OS. these changes are in [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
 
+  The next changes are needed:
 
-## Cambios vs prodcto 1
+ ###  1. docker-compose:
+   ![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
 
-2.1 Cambios en el archivo env
-imagen y explicacion de cada file, como por ejemplo el dialec
+   For this case instead, use a MySQL image is set a Postgres image with 14.1alpine version also is set a different path for the volume, this time pointing to a PostgreSQL.
 
+  ### 1. .env 
+  ![image](https://user-images.githubusercontent.com/31322102/154850725-5be92999-2149-40fa-aac9-0ba467827514.png)
 
-
-## Execution  -- cpuy paste, especificar ptyh especifico de cd uno de los archivos vambiados
-
-
-
-
-This is a derivate product of [todo app](https://github.com/vlondonoo/todo-app) project and it is based on [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) with MySQL configuration.
-
-To configure the Postgres database instead of MySQL it was needed to do some changes in the env environment because it is being used sequalize ORM. For the DIALECT variable was needed to change for Postgres also the credentials, for the docker-compose was changed the DB image and the volume path this configuration is the [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch
-
-The following images are the new configurations:
-**.env file**
-
-![image](https://user-images.githubusercontent.com/31322102/154850725-5be92999-2149-40fa-aac9-0ba467827514.png)
+   It is important to change the dialect where is set the type of database that is used, this configuration is needed in that way because it is using sequelize ORM.
 
 
+## Execution
+
+1. Install [docker](https://docs.docker.com/desktop/) in the local environment 
+1. Download this project from the [main branch](https://github.com/vlondonoo/todo-app-output-docker)
+1. Configure the .env file which is at the root of the project, setting the user and password MySQLcredentials as user and password.
+1. In the terminal go to project the root path and run the command `docker-compose up`.
+1. Go to _localhost:3000_ or the URL or the port that is exposed in the Dockerfile and todo project is up to be used and it should looks like the image below:
+
+![image](https://user-images.githubusercontent.com/31322102/155895114-1092bf01-76c6-4fc0-aecf-fdcc3543dde0.png)
 
 
-**docker-compose file**
 
-![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
+
