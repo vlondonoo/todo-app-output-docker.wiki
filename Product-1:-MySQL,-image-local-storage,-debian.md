@@ -1,6 +1,6 @@
-This first product has been generated from the derivation of [todo-app](https://github.com/vlondonoo/todo-app) using [spl-engine](https://github.com/AlexCortinas/spl-js-engine/wiki/Documentaci%C3%B3n) or [VariaMos tool](https://github.com/VariaMosORG/VariaMos/wiki), which is the base for the next products. the output result is in [output-todo-base](https://github.com/vlondonoo/todo-app-output-docker/tree/output-todo-base) branch.
+This **Product 1** has been generated from the derivation of [todo-app](https://github.com/vlondonoo/todo-app) using [spl-engine](https://github.com/AlexCortinas/spl-js-engine/wiki/Documentaci%C3%B3n) or [VariaMos tool](https://github.com/VariaMosORG/VariaMos/wiki), which is the base for the next products. the output result is in [output-todo-base](https://github.com/vlondonoo/todo-app-output-docker/tree/output-todo-base) branch.
 
-For this product, MySQL database is being configured, additionally it has local storage, and Debian  OS.
+For this **Product 1**, MySQL database is being configured, additionally it has local image storage system, and Debian  OS.
 
 ## Settings to add deployment components.
 
