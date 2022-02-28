@@ -1,6 +1,6 @@
 This first product has been generated from the derivation of [todo-app](https://github.com/vlondonoo/todo-app) using [spl-engine](https://github.com/AlexCortinas/spl-js-engine/wiki/Documentaci%C3%B3n) or [VariaMos tool](https://github.com/VariaMosORG/VariaMos/wiki), which is the base for the next products. the output result is in [output-todo-base](https://github.com/vlondonoo/todo-app-output-docker/tree/output-todo-base) branch.
 
-For this product, as database variability is being configured MySQL, additionally has a local storage, and a Debian  OS.
+For this product, MySQL database is being configured, additionally it has local storage, and Debian  OS.
 
 ## Settings to add deployment components.
 
