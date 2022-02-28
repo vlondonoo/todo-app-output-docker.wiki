@@ -4,7 +4,7 @@ For this product, MySQL database is being configured, additionally it has local 
 
 ## Settings to add deployment components.
 
-In order to dockerize this first product in comparison with the output-based application, it is added some files configuration in order to deploy it.
+In order to dockerize this first product in comparison with the output-based application, some configuration files are added to deploy it.
 
 ### 1.  **[Dockerfile](https://dockerlabs.collabnix.com/beginners/dockerfile/Writing-dockerfile.html)**:
 which is a simple text file that contains the commands a user could call to assemble an image.
