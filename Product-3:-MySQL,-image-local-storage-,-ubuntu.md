@@ -1,6 +1,6 @@
-This is the third product configured that is based on Debian image [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) which is derivated from  [todo app](https://github.com/vlondonoo/todo-app) project.
+This is the third product configured based on [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) which is derivated from [todo app](https://github.com/vlondonoo/todo-app) project.
 
-## Changes with respect to product 1
+## Changes from product 1
   To dockerize this new application using image variability which this time is Ubuntu OS, using local storage and MySQL database. The change needed is in [node-12-image](https://github.com/vlondonoo/todo-app-output-docker/tree/node-12-image) branch.
 
   The only change is in the Dockerfile which is found in the project root of the node-12-image branch in this todo-app-output-docker repository, here is the file content:
