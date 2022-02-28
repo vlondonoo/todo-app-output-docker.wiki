@@ -5,7 +5,7 @@ This is a second product configured that is based on MySQL [Product 1](https://g
 
   The next changes are needed:
 
- ###  1. **docker-compose**
+  1. **docker-compose**
 
  This file is found in the project root of the postgres-image branch in this todo-app-output-docker repository.
 
@@ -15,7 +15,7 @@ This is a second product configured that is based on MySQL [Product 1](https://g
 
 
 
-  ###  1. **.env** 
+  2. **.env** 
 
  This file is found in the project root of the postgres-image branch in this todo-app-output-docker repository.
 
