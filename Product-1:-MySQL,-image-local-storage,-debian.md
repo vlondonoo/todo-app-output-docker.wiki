@@ -8,7 +8,7 @@ In order to dockerize this first product in comparison with the output-based app
 
 ### 1.  **[Dockerfile](https://dockerlabs.collabnix.com/beginners/dockerfile/Writing-dockerfile.html)**:
 It is a simple text file that contains the commands a user could call to assemble an image.
-this file is found in the project root of the main branch in this todo-app-output-docker repository, here is the file content:
+This file is found at _todo-app-output-docker/Dockerfile_ repository ([go to this link](https://github.com/vlondonoo/todo-app-output-docker/blob/main/Dockerfile)), here is the file content:
 
   ![image](https://user-images.githubusercontent.com/31322102/154849395-abb09440-4ba7-4eed-8022-ba51d9c07722.png)
 
