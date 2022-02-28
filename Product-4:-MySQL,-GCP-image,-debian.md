@@ -13,7 +13,7 @@ This time the storage is in cloud using google cloud platform instead of being i
 
   To run the project in the local environment is needed to get credentials that identify the project and the user that is trying to get access to the storge either to save or delete the images uploaded from the todo app, this credential generate a JSON file, the credentials can be created using this [web page](https://cloud.google.com/appengine/docs/flexible/nodejs/using-cloud-storage).
 
-##  Changes with respect to product 1
+##  Changes from product 1
 
  Instead of using the local environment to save and delete different images, to set in the up and run application deployed with cloud storage is needed to change some files in the code doing specific modifications based on [GCP configuration](https://cloud.google.com/storage/docs/reference/libraries#client-libraries-usage-nodejs). The changes from the different files are in the following images:
  
