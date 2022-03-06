@@ -3,23 +3,7 @@ The todo images will be saved in **cloud** using google cloud platform with a bu
 
 
 
-
-
 ![Deployment structure-Page-2 drawio (4)](https://user-images.githubusercontent.com/31322102/156936180-afccd497-cfe2-4997-9cbb-f841b125b02f.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -46,26 +30,21 @@ The todo images will be saved in **cloud** using google cloud platform with a bu
 
    ![image](https://user-images.githubusercontent.com/31322102/155898028-22d3b624-87ec-4108-b95a-d9f569ebea5a.png)
 
-   This change is a new package neede to work with **GCP**, to install gcp package run `npm install` command.
+   This change is a new package needed to work with **GCP**, in order to install this gcp package run `npm install` command.
 
  ###  2. **list.ejs**
 
-  The file is found at [todo-app-output-docker/views/todo/list.ejs](https://github.com/vlondonoo/todo-app-output-docker/blob/gcp-images/views/todo/list.ejs) path of the gcp-images branch in this todo-app-output-docker repository.
+  The file is found at [todo-app-output-docker/views/todo/list.ejs](https://github.com/vlondonoo/todo-app-output-docker/blob/gcp-images/views/todo/list.ejs) path of the gcp-images branch in this todo-app-output-docker repository. The green code in the figure is added code and the red code it is the one deleted.
   
 ![image](https://user-images.githubusercontent.com/31322102/156943886-69215064-31fe-4328-a02e-7879cb1a3420.png)
 
-
-
-  The red lines are specifying the last code to read the images from local storage, the green ones are the ones modified to read from the cloud.
-  The changes made here are about the location of the images to show them on the website because for this case are pointing to the cloud URL and it should read them from there
-
-
+  The changes made here are about the location of the images to show them on the website because for this case are pointing to the cloud URL and it should read them from there.
 
 
 ###   3. **todoController.js**
 
    The file is at [todo-app-output-docker/controllers/todoController.js](https://github.com/vlondonoo/todo-app-output-docker/blob/gcp-images/controllers/todoController.js) path of the gcp-images branch in this todo-app-output-docker repository.
-The geen images code in the figures are the added code and the red code it is the one deleted
+The green code in the figures are the added code and the red code is the one deleted
 
   ![image](https://user-images.githubusercontent.com/31322102/156943369-daf6edc6-4546-4496-ba7d-b8fb5c636b75.png)
 
@@ -82,11 +61,9 @@ The geen images code in the figures are the added code and the red code it is th
  ![image](https://user-images.githubusercontent.com/31322102/156943433-7cb40d7b-e5b2-41ab-8fbe-94101a54afc4.png)
 
 
- The variable _bucketUrl_ is the one that has the information where the images should be saved
-_bucketUrl_
+ The variable _bucketUrl_ is the one that has the information where the images should be saved.
 
-For the _delete_ function also was added some new code to delete the images from the GCP bucket
-
+Inside the _delete_ function also was added the next new code to delete the images from the GCP bucket.
 
 ![image](https://user-images.githubusercontent.com/31322102/156944057-df3e9901-7f6d-478e-a09a-d86fa4ff4978.png)
 
