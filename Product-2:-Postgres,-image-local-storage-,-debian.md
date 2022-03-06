@@ -14,7 +14,7 @@ This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/to
 
   ### 1. **docker-compose**
 
- This file is found at [_todo-app-output-docker/docker-compose.yml_](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/docker-compose.yml) of the postgres-image branch in this todo-app-output-docker repository, the lines selected with a red box are the specific changes into the file
+ This file is found at [_todo-app-output-docker/docker-compose.yml_](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/docker-compose.yml) of the postgres-image branch in this todo-app-output-docker repository, the lines with a red box are the specific changes to the file.
 
    ![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
 
