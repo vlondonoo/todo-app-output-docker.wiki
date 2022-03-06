@@ -52,8 +52,8 @@ The todo images will be saved in **cloud** using google cloud platform with a bu
 
   The file is found at [todo-app-output-docker/views/todo/list.ejs](https://github.com/vlondonoo/todo-app-output-docker/blob/gcp-images/views/todo/list.ejs) path of the gcp-images branch in this todo-app-output-docker repository.
   
+![image](https://user-images.githubusercontent.com/31322102/156943886-69215064-31fe-4328-a02e-7879cb1a3420.png)
 
-  ![image](https://user-images.githubusercontent.com/31322102/155899872-24f2a807-ea6d-4e80-9b33-53ceb9303d38.png)
 
 
   The red lines are specifying the last code to read the images from local storage, the green ones are the ones modified to read from the cloud.
@@ -86,6 +86,10 @@ The geen images code in the figures are the added code and the red code it is th
 _bucketUrl_
 
 For the _delete_ function also was added some new code to delete the images from the GCP bucket
+
+
+![image](https://user-images.githubusercontent.com/31322102/156944057-df3e9901-7f6d-478e-a09a-d86fa4ff4978.png)
+
 
 
 ## Execution
