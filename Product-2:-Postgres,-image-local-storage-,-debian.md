@@ -14,7 +14,7 @@ This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/to
 
   ### 1. **docker-compose**
 
- This file is found at [_todo-app-output-docker/docker-compose.yml_](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/docker-compose.yml) of the postgres-image branch in this todo-app-output-docker repository.
+ This file is found at [_todo-app-output-docker/docker-compose.yml_](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/docker-compose.yml) of the postgres-image branch in this todo-app-output-docker repository, the lines selected with a red box are the specific changes into the file
 
    ![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
 
@@ -23,7 +23,8 @@ This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/to
 
   ### 2. **.env** 
 
- This file is found in the project root of the postgres-image branch in this todo-app-output-docker repository.
+ This file is found at [todo-app-output-docker/.env.docker.example](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/.env.docker.example) repository, bellow is the file containing from postgres-image branch in this todo-app-output-docker repository.
+
 
   ![image](https://user-images.githubusercontent.com/31322102/154850725-5be92999-2149-40fa-aac9-0ba467827514.png)
 
@@ -34,9 +35,9 @@ This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/to
 
 1. Install [docker](https://docs.docker.com/desktop/) in the local environment. 
 1. Download this project from the [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
-1. Configure the .env file which is at the root of the project, setting the user and password Postgres credentials as user and password.
+1. Configure the .env file which is at [todo-app-output-docker/.env.docker.example](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/.env.docker.example), setting the _username_ and _password_ Postgres credentials as user and password.
 1. In the terminal go to project the root path and run the command `docker-compose up`.
-1. Go to _localhost:3000_ or the URL or the port that is exposed in the Dockerfile and todo project is up to be used and it should look like the image below:
+1. Go to `localhost:3000` or the URL or the port that is exposed in the Dockerfile and todo project is up to be used and it should look like the image below:
 
 ![image](https://user-images.githubusercontent.com/31322102/155895114-1092bf01-76c6-4fc0-aecf-fdcc3543dde0.png)
 
