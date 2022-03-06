@@ -1,5 +1,12 @@
 This is the second product configured based on MySQL [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) which is derivated from  [todo app](https://github.com/vlondonoo/todo-app) project.
 
+
+
+
+![Deployment structure-Page-2 drawio (6)](https://user-images.githubusercontent.com/31322102/156936231-f9f532a1-35c8-4dc1-843a-8962aea9bb9f.png)
+
+
+
 ## Changes from product 1
   To dockerize this new project using database variability which this time is Postgres, with local storage and Debian OS. these changes are in [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
 
