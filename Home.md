@@ -16,6 +16,8 @@ The diagram below describes how were obtained the four products.
 **Product 1** (First item mentioned above) was taken as a base in order to do the other configurations and thus generate the other products. Additionally, the next pages detail the configuration of each of the products.
 
 
+
+
 ![Deployment structure-Page-3 drawio (7)](https://user-images.githubusercontent.com/31322102/156942360-e8db0b3f-b464-4164-bc6e-0261c69d3381.png)
 
 
