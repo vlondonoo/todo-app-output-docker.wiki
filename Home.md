@@ -14,3 +14,8 @@ As a result of the variabilities above the products generated are:
 
 The first item has been taken as the base product and from there generates the rest of the products depending on the variability.
 In the next pages is the configuration of each of the products.
+
+
+
+![Deployment structure-Page-3 drawio](https://user-images.githubusercontent.com/31322102/156935857-afa669a3-6855-482c-ac93-c498bd8a65b2.png)
+
