@@ -59,7 +59,7 @@ It is a file that has the configuration needed that is set for the project as My
 1. Download this project from the [main branch](https://github.com/vlondonoo/todo-app-output-docker).
 1. Configure the [.env file](https://github.com/vlondonoo/todo-app-output-docker/blob/main/.env.docker.example) which is at the root of the project, setting the _username_ and _password_ MySQL credentials.
 1. In the terminal go to project the root path and run the command `docker-compose up`.
-1. Go to _localhost:3000_ or the URL or the port that is exposed in the Dockerfile and todo project is up to be used and it should look like the image below:
+1. Go to `localhost:3000` or the URL or the port that is exposed in the Dockerfile and todo project is up to be used and it should look like the image below:
 
 ![image](https://user-images.githubusercontent.com/31322102/155895114-1092bf01-76c6-4fc0-aecf-fdcc3543dde0.png)
 
