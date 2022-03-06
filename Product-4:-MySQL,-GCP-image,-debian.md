@@ -1,4 +1,4 @@
-This **Product 4** i based on [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian).
+This **Product 4** is based on [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian).
 The todo images will be saved in **cloud** using google cloud platform with a bucket, instead of saving them in a local folder; this configuration can be found in [gcp-images](https://github.com/vlondonoo/todo-app-output-docker/tree/gcp-images) branch, and The following figure is the configuration for this specific product.
 
 
