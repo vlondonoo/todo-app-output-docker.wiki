@@ -10,11 +10,11 @@ This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/to
 ## Changes from product 1
   To dockerize this **Product 2** using database variability, with local storage and Debian OS. these changes are in [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
 
-  The next files changes are needed:
+  The next files changes are needed and the lines with a red box are the specific changes to the file.
 
   ### 1. **docker-compose**
 
- This file is found at [_todo-app-output-docker/docker-compose.yml_](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/docker-compose.yml) of the postgres-image branch in this todo-app-output-docker repository, the lines with a red box are the specific changes to the file.
+ This file is found at [_todo-app-output-docker/docker-compose.yml_](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/docker-compose.yml) of the postgres-image branch in this todo-app-output-docker repository.
 
    ![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
 
