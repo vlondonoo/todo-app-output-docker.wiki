@@ -16,8 +16,8 @@ The first item has been taken as the base product and from there generates the r
 In the next pages is the configuration of each of the products.
 
 
+![Deployment structure-Page-3 drawio (7)](https://user-images.githubusercontent.com/31322102/156942360-e8db0b3f-b464-4164-bc6e-0261c69d3381.png)
 
-![Deployment structure-Page-3 drawio (6)](https://user-images.githubusercontent.com/31322102/156940790-3accd733-37fb-42e9-b6fa-f3fa7fda4949.png)
 
 
 
