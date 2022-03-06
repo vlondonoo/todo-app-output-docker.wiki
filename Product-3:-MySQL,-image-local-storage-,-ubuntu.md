@@ -17,7 +17,7 @@ This change is about the image version, for this is _node:12_ image which is ubu
 
 1. Install [docker](https://docs.docker.com/desktop/) in the local environment. 
 1. Download this project from the [node-12-image](https://github.com/vlondonoo/todo-app-output-docker/tree/node-12-image) branch.
-1. Configure the .env file which is at [todo-app-output-docker/.env.docker.example]https://github.com/vlondonoo/todo-app-output-docker/blob/node-12-image/.env.docker.example), setting the _username_ and _password_ MySQL credentials as user and password.
+1. Configure the .env file which is at [todo-app-output-docker/.env.docker.example](https://github.com/vlondonoo/todo-app-output-docker/blob/node-12-image/.env.docker.example), setting the _username_ and _password_ MySQL credentials as user and password.
 1. In the terminal go to project the root path and run the command `docker-compose up`.
 1. Go to `localhost:3000` or the URL or the port that is exposed in the Dockerfile and todo project is up to be used and it should look like the image below:
 
