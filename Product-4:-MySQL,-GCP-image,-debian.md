@@ -1,6 +1,28 @@
 This is the fourth product configured, based on local Storage [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) which is derivate from  [todo app](https://github.com/vlondonoo/todo-app) project.
 This time the storage is in cloud using google cloud platform instead of being in the local with a bucket, this configuration can be found in [gcp-images](https://github.com/vlondonoo/todo-app-output-docker/tree/gcp-images) branch
 
+
+
+
+
+![Deployment structure-Page-2 drawio (4)](https://user-images.githubusercontent.com/31322102/156936180-afccd497-cfe2-4997-9cbb-f841b125b02f.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## What is google cloud platform(GCP)?:
 
 [Google Cloud Platform](https://www.ucloudstore.com/google-cloud-platform/) is Google's massive cloud infrastructure, which operates the traffic and work of all Google users. Its services are mainly based on the creation and implementation of applications and websites with Google.
