@@ -1,4 +1,4 @@
-This is the second product configured based on MySQL [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) which is derivated from  [todo app](https://github.com/vlondonoo/todo-app) project.
+This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian).
 
 
 
