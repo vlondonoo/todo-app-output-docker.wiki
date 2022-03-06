@@ -10,7 +10,7 @@ This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/to
 ## Changes from product 1
   To dockerize this **Product 2** using database variability, with local storage and Debian OS. these changes are in [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
 
-  The next files changes are needed and the lines with a red box are the specific changes to the file.
+  The next files changes are needed and the lines with a red box are the specific changes to the files in comparison with **Product 1**.
 
   ### 1. **docker-compose**
 
