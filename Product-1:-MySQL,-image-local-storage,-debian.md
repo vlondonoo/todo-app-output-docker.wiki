@@ -44,11 +44,11 @@ For the database is configurated an image _mysql:5.7_, that can be found in [doc
 the environment commands are the _MySQL credentials_, also are configured there the _exposed ports_.
 
 ### 3.  **.env**:
-It is a file that has the configuration needed that is set for the project as MySQL information. This file is found in the project root of the main branch in this todo-app-output-docker repository, here is the file content:
+It is a file that has the configuration needed that is set for the project as MySQL information. This file is found at [todo-app-output-docker/.env.docker.example](https://github.com/vlondonoo/todo-app-output-docker/blob/main/.env.docker.example) repository, bellow is the file containing the main branch in this todo-app-output-docker repository
 
   ![image](https://user-images.githubusercontent.com/31322102/155894679-d0fbee4e-6fd5-408d-be9d-96556fdb12ed.png)
 
- As this project is using the ORM [sequelize ](https://sequelize.org/) is important to specify the dialect which means the database, for this case is MySQL and the host which depends on where is running the project, here as a dockerized project should be the name of configuration name for the database in the docker-compose.yml.
+ As **Product 1**  is using the ORM [sequelize ](https://sequelize.org/) is important to specify the dialect which means the database, for this case is MySQL and the host which depends on where is running the project, here as a dockerized project should be the name of configuration name for the database in the docker-compose.yml.
 
 ![image](https://user-images.githubusercontent.com/31322102/156937654-828ff6e3-e933-4e94-a6b6-9c7c2f356759.png)
 
