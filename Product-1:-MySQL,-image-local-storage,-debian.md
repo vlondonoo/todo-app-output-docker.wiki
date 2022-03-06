@@ -2,6 +2,15 @@ This **Product 1** has been generated from the derivation of [todo-app](https://
 
 For this **Product 1**, MySQL database is being configured, additionally it has local image storage system, and Debian  OS.
 
+
+
+![Deployment structure-Page-2 drawio (7)](https://user-images.githubusercontent.com/31322102/156936288-b550dd78-cf20-4d16-ab2b-4b85f7a3192d.png)
+
+
+
+
+
+
 ## Settings to add deployment components.
 
 In order to dockerize this first product in comparison with the output-based application, some configuration files are added to deploy it.
