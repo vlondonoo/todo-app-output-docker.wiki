@@ -7,7 +7,7 @@ This **Product 3** is based on [Product 1](https://github.com/vlondonoo/todo-app
 
 
 ## Changes from product 1
-  To dockerize this **Product 3** using Ubuntu OS, local storage, and MySQL database. The only change is at [todo-app-output-docker/Dockerfile](https://github.com/vlondonoo/todo-app-output-docker/blob/node-12-image/Dockerfile) which is found in the  node-12-image branch in this todo-app-output-docker repository, bellow is the file content. the lines with a red box are the specific changes to the file.
+  To dockerize this **Product 3** using Ubuntu OS, local storage, and MySQL database. The only change is at [todo-app-output-docker/Dockerfile](https://github.com/vlondonoo/todo-app-output-docker/blob/node-12-image/Dockerfile) which is found in the  node-12-image branch in this todo-app-output-docker repository, bellow is the file content and the lines with a red box are the specific changes to the file in comparison with **Product 1**.
 
 ![image](https://user-images.githubusercontent.com/31322102/154850952-e8bae51f-a041-4cb4-b9cd-2d101c5e8580.png)
 
