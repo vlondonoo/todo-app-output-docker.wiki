@@ -17,8 +17,9 @@ In the next pages is the configuration of each of the products.
 
 
 
+![Deployment structure-Page-3 drawio (6)](https://user-images.githubusercontent.com/31322102/156940790-3accd733-37fb-42e9-b6fa-f3fa7fda4949.png)
 
-![Deployment structure-Page-3 drawio (5)](https://user-images.githubusercontent.com/31322102/156938541-c0bf2052-715d-4bf0-b0a6-9c91573369ce.png)
+
 
 
 
