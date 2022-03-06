@@ -1,4 +1,4 @@
-This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian).
+This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) with the configuration bellow.
 
 
 
@@ -8,18 +8,17 @@ This **Product 2** is based on MySQL [Product 1](https://github.com/vlondonoo/to
 
 
 ## Changes from product 1
-  To dockerize this new project using database variability which this time is Postgres, with local storage and Debian OS. these changes are in [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
+  To dockerize this **Product 2** using database variability, with local storage and Debian OS. these changes are in [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
 
-  The next changes are needed:
+  The next files changes are needed:
 
   ### 1. **docker-compose**
 
- This file is found in the project root of the postgres-image branch in this todo-app-output-docker repository.
+ This file is found at [_todo-app-output-docker/docker-compose.yml_](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/docker-compose.yml) of the postgres-image branch in this todo-app-output-docker repository.
 
    ![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
 
-   For this case instead, use a MySQL image is set a Postgres image with 14.1alpine version also is set a different path for the volume, this time pointing to a PostgreSQL.
-
+   For this case instead, use a MySQL image is set a Postgres image with _14.1alpine_ version also is set a different path for the volume, this time pointing to a _PostgreSQL_.
 
 
   ### 2. **.env** 
