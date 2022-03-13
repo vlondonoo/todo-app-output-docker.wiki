@@ -56,9 +56,9 @@ The green code in the figures are the added code and the red code is the one del
 
    ![image](https://user-images.githubusercontent.com/31322102/154851706-a9bed87d-5b74-4343-a921-9313b79e3e4f.png)
 
-   Additionally, the _add_ function in the controller to save the images is configured with the code:
+   Additionally, To save the images in the cloud  inside _add function_ is included the next code:
 
- ![image](https://user-images.githubusercontent.com/31322102/156943433-7cb40d7b-e5b2-41ab-8fbe-94101a54afc4.png)
+ ![image](https://user-images.githubusercontent.com/31322102/158082588-6f9ece74-9078-4ca6-821c-283873705cca.png)
 
 
  The variable _bucketUrl_ is the one that has the information where the images should be saved.
