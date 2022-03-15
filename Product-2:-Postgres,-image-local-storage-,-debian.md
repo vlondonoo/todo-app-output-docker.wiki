@@ -36,7 +36,7 @@ This **Product 2** is based on [Product 1](https://github.com/vlondonoo/todo-app
 1. Install [docker](https://docs.docker.com/desktop/) in the local environment. 
 1. Download this project from the [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
 1. Configure the .env file which is at [todo-app-output-docker/.env.docker.example](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/.env.docker.example), setting the _username_ and _password_ Postgres credentials as user and password.
-1. In the terminal go to project the root path and run the command `docker-compose up`.
+1. In the Terminal go to project path and run the command `docker-compose up`.
 1. Go to `localhost:3000` or the URL or the port that is exposed in the Dockerfile and todo project is up to be used and it should look like the image below:
 
 ![image](https://user-images.githubusercontent.com/31322102/155895114-1092bf01-76c6-4fc0-aecf-fdcc3543dde0.png)
