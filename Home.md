@@ -1,19 +1,19 @@
-todo-app-output-docker is a project which has three different generated products from [todo-app](https://github.com/vlondonoo/todo-app) project which were  dockerized by three different variabilities:
+todo-app-output-docker is a project which has three different generated products from the [todo-app](https://github.com/vlondonoo/todo-app) project, which were  dockerized by three different variabilities:
 
- 1. Database: they were MySQL and Postgress.
- 2. Operative System: it was selected between  Debian and ubuntu.
- 3. Storage: it was selected between local environment and google cloud platform.
+ 1. Database: they were MySQL and Postgres.
+ 2. Operative System: it was selected between  Debian and Ubuntu.
+ 3. Storage: it was selected between the local environment and Google Cloud Platform.
 
 
-As a result of the variabilities above the products generated are:
+As a result of the variabilities above, the products generated are:
 
- 1. MySQL database, local storage, and Debian node image.
- 1. Postgres database, local storage, and Debian node image.
- 1. MySQL database, google cloud platform for storage, and Debian node image.
- 1. MySQL database, local storage, and ubuntu node image.
+ * **Product 1:** MySQL database, local storage, and Debian node image.
+ * **Product 2:** Postgres database, local storage, and Debian node image.
+ * **Product 3:** MySQL database, Google Cloud Platform for storage, and Debian node image.
+ * **Product 4:** MySQL database, local storage, and Ubuntu node image.
 
 The diagram below describes how were obtained the four products. 
-**Product 1** (First item mentioned above) was taken as a base in order to do the other configurations and thus generate the other products. Additionally, the next pages detail the configuration of each of the products.
+**Product 1** was taken as a base to do the other configurations and thus generate the other products. Additionally, the next pages detail the configuration of each of the products.
 
 
 
