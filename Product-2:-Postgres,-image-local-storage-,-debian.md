@@ -1,4 +1,4 @@
-This **Product 2** is based on [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) with the configuration bellow.
+This **Product 2** is based on [Product 1](https://github.com/vlondonoo/todo-app-output-docker/wiki/Product-1:-MySQL,-image-local-storage,-debian) with the following configuration.
 
 
 
@@ -8,27 +8,27 @@ This **Product 2** is based on [Product 1](https://github.com/vlondonoo/todo-app
 
 
 ## Changes from product 1
-  To dockerize this **Product 2** using database variability, with local storage and Debian OS. these changes are in [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
+  To dockerize this **Product 2** using database variability, with local storage and Debian OS. These changes are in [postgres-image](https://github.com/vlondonoo/todo-app-output-docker/tree/postgres-image) branch.
 
   The next files changes are needed and the lines with a red box are the specific changes to the files in comparison with **Product 1**.
 
   ### 1. **docker-compose**
 
- This file is found at [_todo-app-output-docker/docker-compose.yml_](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/docker-compose.yml) of the postgres-image branch in this todo-app-output-docker repository.
+ This file is found at the [_todo-app-output-docker/docker-compose.yml_](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/docker-compose.yml) of the postgres-image branch in this todo-app-output-docker repository.
 
    ![image](https://user-images.githubusercontent.com/31322102/154850483-f0253934-68af-418b-983c-1d124002b07d.png)
 
-   For this case instead, use a MySQL image is set a Postgres image with _14.1alpine_ version also is set a different path for the volume, this time pointing to a _PostgreSQL_.
+   For this case instead, using a MySQL image is set a Postgres image with _14.1alpine_ version also is changed the path for the volume, which is pointing to a _PostgreSQL_.
 
 
   ### 2. **.env** 
 
- This file is found at [todo-app-output-docker/.env.docker.example](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/.env.docker.example) repository, bellow is the file containing from postgres-image branch in this todo-app-output-docker repository.
+ This file is found at the [todo-app-output-docker/.env.docker.example](https://github.com/vlondonoo/todo-app-output-docker/blob/postgres-image/.env.docker.example) repository, below is the file content from postgres-image branch in this todo-app-output-docker repository.
 
 
   ![image](https://user-images.githubusercontent.com/31322102/154850725-5be92999-2149-40fa-aac9-0ba467827514.png)
 
-   It is important to change the dialect where is set the type of database is used, this configuration is needed in that way because it is using sequelize ORM.
+   It is important to change the dialect where is set the type of database used.
 
 
 ## Execution
